@@ -1,0 +1,26 @@
+SKU_ID,Product_Name,Category,Supplier,Cost_Price_INR,Selling_Price_INR,GST_Pct,Stock_Qty,Reorder_Level
+SKU-101,Dell Latitude 3440 Laptop,Electronics,TechSource India,42000,52500,18,14,10
+SKU-102,HP LaserJet Pro M126nw,Electronics,TechSource India,13500,17900,18,9,8
+SKU-103,Logitech MX Master 3S Mouse,Accessories,Peripherals Hub,5800,8495,18,34,15
+SKU-104,Keychron K2 Mechanical Keyboard,Accessories,Peripherals Hub,6200,8999,18,22,12
+SKU-105,Samsung 27-inch IPS Monitor,Electronics,DisplayCorp,12800,16999,18,11,10
+SKU-106,SanDisk 1TB Extreme Portable SSD,Storage,DataStore Distributors,6900,9499,18,28,15
+SKU-107,TP-Link Archer AX55 Wi-Fi 6 Router,Networking,NetGear Solutions,4100,5799,18,19,10
+SKU-108,APC 1100VA Line-Interactive UPS,Power & Backup,VoltSafe India,4800,6500,18,7,10
+SKU-109,Ergonomic Mesh Office Chair,Furniture,ComfortWork Co.,6400,9500,18,16,8
+SKU-110,Motorized Standing Desk Frame,Furniture,ComfortWork Co.,15500,21900,18,5,6
+SKU-111,JK Copier A4 Paper (500 Sheets),Stationery,PaperMart Wholesale,210,310,12,180,50
+SKU-112,Classmate Spiral Notebook Pack (6),Stationery,PaperMart Wholesale,240,360,12,95,30
+SKU-113,Pilot V7 Rollerball Pen Box (12),Stationery,PaperMart Wholesale,420,600,12,64,25
+SKU-114,Whiteboard Magnetic 4x3 ft,Office Supplies,OfficeCraft,1650,2499,18,12,8
+SKU-115,Epson EcoTank L3250 All-in-One,Electronics,TechSource India,11200,14500,18,6,8
+SKU-116,Jabra Evolve2 40 USB Headset,Accessories,Peripherals Hub,7200,9999,18,15,10
+SKU-117,Seagate 2TB Backup Plus HDD,Storage,DataStore Distributors,4500,6299,18,31,15
+SKU-118,Anker 65W GaN Fast Charger,Accessories,VoltSafe India,2100,3199,18,42,20
+SKU-119,Belkin 6-Socket Surge Protector,Power & Backup,VoltSafe India,950,1499,18,38,15
+SKU-120,Wacom One Pen Display Tablet,Electronics,DisplayCorp,18500,24900,18,4,6
+SKU-121,Apsara Platinum Pencils Box (100),Stationery,PaperMart Wholesale,320,480,12,88,30
+SKU-122,Casio MJ-12D Desktop Calculator,Office Supplies,OfficeCraft,340,495,12,52,20
+SKU-123,Godrej 2-Door Steel Filing Cabinet,Furniture,ComfortWork Co.,9200,12800,18,8,6
+SKU-124,D-Link 8-Port Gigabit Switch,Networking,NetGear Solutions,1450,2150,18,25,12
+SKU-125,Canon EOS R50 Mirrorless Kit,Electronics,DisplayCorp,51000,62999,18,3,5
